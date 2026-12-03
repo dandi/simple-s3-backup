@@ -1,5 +1,8 @@
 # Simple S3 Backup
 
+> [!IMPORTANT]
+> **This repository is archived.** The S3 backup is now an official part of DANDI Compute: `dandicompute backup` in [dandi-compute-core](https://github.com/dandi-compute/dandi-compute-core), documented in [`docs/backup.md`](https://github.com/dandi-compute/dandi-compute-core/blob/main/docs/backup.md). Its `partitions.json` is now [`src/dandi_compute_code/backup/partitions.json`](https://github.com/dandi-compute/dandi-compute-core/blob/main/src/dandi_compute_code/backup/partitions.json) there, and `s3backup dandi <command>` is now `dandicompute backup <command>`. This repository keeps the history.
+
 Simple scripts for running backup on MIT cluster.
 
 Monitor current status at: https://github.com/dandi/backup-status
